@@ -1,4 +1,5 @@
 # To-Do-List-Tracker
+A command-line to-do list written in C. Add, check off and delete tasks, which are saved to `tasks.txt`.
 
 ## Features
 - Add new tasks
