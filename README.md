@@ -14,9 +14,6 @@
 gcc todolist.c -o todolist           
 ./todolist                           
 
-## (Window)
 
-gcc todolist.c -o todolist.exe
-todolist.exe
 
 
