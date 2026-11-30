@@ -33,5 +33,11 @@ gcc todolist.c -o todolist
 ### Step 2: Use the application
 Follow the unstructions displayed in the terminal to manage your tasks.
 
+## Photos
+<img width="580" height="127" alt="Screenshot 2026-11-29 at 18 00 20" src="https://github.com/user-attachments/assets/205cbbdb-7fdc-4460-9ac1-2c8cd196d8a5" />
+
+<img width="660" height="184" alt="Screenshot 2026-11-29 at 18 00 45" src="https://github.com/user-attachments/assets/6e00bed2-92d3-4710-818d-fd72eb28a173" />
+
+
 
 
