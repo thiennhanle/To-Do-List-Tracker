@@ -1,5 +1,4 @@
 # To-Do-List-Tracker
-An to-do list application coded using C to help user keep track of and managetheir daily tasks
 
 ## 📌 Table of Contents
 - [Overview](#overview)
