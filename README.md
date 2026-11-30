@@ -1,3 +1,4 @@
+<img width="445" height="239" alt="Screenshot 2026-11-29 at 18 12 27" src="https://github.com/user-attachments/assets/db47f60c-c11d-4997-8f59-b820b4ebab99" />
 # To-Do-List-Tracker
 
 ## 📌 Table of Contents
@@ -47,7 +48,8 @@ Follow the unstructions displayed in the terminal to manage your tasks.
 ## Photos
 <img width="580" height="127" alt="Screenshot 2026-11-29 at 18 00 20" src="https://github.com/user-attachments/assets/205cbbdb-7fdc-4460-9ac1-2c8cd196d8a5" />
 
-<img width="660" height="184" alt="Screenshot 2026-11-29 at 18 00 45" src="https://github.com/user-attachments/assets/6e00bed2-92d3-4710-818d-fd72eb28a173" />
+<img width="439" height="213" alt="Screenshot 2026-11-29 at 18 12 44" src="https://github.com/user-attachments/assets/48634b43-b2c4-429a-b2ad-c31ec6ecd049" />
+
 
 ## Outcome
 The application are made to provide a simple way for users to manage their daily tasks directly from the terminal.
