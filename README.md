@@ -1,5 +1,16 @@
 # To-Do-List-Tracker
 
+## 📌 Table of Contents
+- [Overview](#overview)
+- [Features](#features)
+- [Built with](#built-with)
+- [Development Process](#development-process)
+- [How to run](#how-to-run-mac-or-linux)
+- [Photos](#photos)
+- [Challenge and Reflections](#challenge-and-reflections)
+- [Outcome](#outcome)
+- [Future Improvements](#future-improvements)
+
 ## Overview
 To-Do List Tracker is a command-line application written in C that helps users organize and manage their daily tasks, mark tasks as completed(1) or incomplete(0), and delete tasks they no longer need.
 
