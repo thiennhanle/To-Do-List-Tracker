@@ -38,6 +38,12 @@ Follow the unstructions displayed in the terminal to manage your tasks.
 
 <img width="660" height="184" alt="Screenshot 2026-11-29 at 18 00 45" src="https://github.com/user-attachments/assets/6e00bed2-92d3-4710-818d-fd72eb28a173" />
 
+## Outcome
+The application are made to provide a simple way for users to manage their daily tasks directly from the terminal.
+
+## Future Improvements
+- Adding deadlines for tasks
+- Organizing tasks into categories
 
 
 
